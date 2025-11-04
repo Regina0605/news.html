@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Belajar Bootstrap 5 Dasar</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+  <!-- Navbar -->
+  <nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand fw-bold" href="#">Bootstrap Class</a>
+      <button class="navbar-toggler">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-white text-center py-5">
+    <div class="container px-4" style="max-width: 900px;">
+      <h2 class="fw-bold mb-3">Latihan Mahasiswa</h2>
+      <p class="text-muted">Belajar Bootstrap 5 dengan contoh nyata dan latihan praktis</p>
+      
+      <div class="card mt-4 mx-auto" style="max-width: 700px;">
+        <div class="card-body text-start" style="padding: 2rem 3rem;">
+          <ol class="mb-0" style="padding-left: 1.5rem;">
+            <li class="mb-2">Ubah warna tema navbar menjadi <span class="text-danger">bg-dark</span></li>
+            <li class="mb-2">Tambahkan satu section baru: isi ini tiga card sejajar</li>
+            <li class="mb-2">Gunakan grid 9:3 untuk membagi konten utama dan sidebar</li>
+            <li class="mb-2">Tambahkan modal "Bootstrap untuk ditampilkan" tombol "Klik"</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latihan: Tiga Card Sejajar -->
+  <section class="container my-5 px-4">
+    <h2 class="fw-bold text-center mb-4">Latihan: Tiga Card Sejajar</h2>
+
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="/TRUMP-MAIN_1762165364126_hpMain_16x9.avif" class="card-img-top" alt="Gambar 1">
+          <div class="card-body text-center">
+            <h5 class="card-title">Card 1</h5>
+            <p class="card-text">Contoh card pertama dengan Bootstrap 5.</p>
+            <a href="#" class="btn btn-primary btn-sm">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="/TRUMP-MAIN_1762165364126_hpMain_16x9.avif" class="card-img-top" alt="Gambar 2">
+          <div class="card-body text-center">
+            <h5 class="card-title">Card 2</h5>
+            <p class="card-text">Card kedua dengan desain responsif.</p>
+            <a href="#" class="btn btn-primary btn-sm">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="/TRUMP-MAIN_1762165364126_hpMain_16x9.avif" class="card-img-top" alt="Gambar 3">
+          <div class="card-body text-center">
+            <h5 class="card-title">Card 3</h5>
+            <p class="card-text">Card ketiga dengan tombol outline.</p>
+            <a href="#" class="btn btn-primary btn-sm">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contoh Grid 9:3 -->
+  <section class="container my-5 px-4">
+    <h2 class="fw-bold text-center mb-4">Contoh Grid 9:3</h2>
+
+    <div class="row g-0 rounded shadow-sm overflow-hidden">
+      <!-- Konten Utama -->
+      <div class="col-md-9">
+        <div class="p-4 bg-light h-100">
+          <h5 class="fw-bold">Konten Utama</h5>
+          <p class="mb-0">
+            Bagian ini berisi konten utama halaman seperti artikel atau berita.
+            Grid sistem Bootstrap memungkinkan pembagian layout yang fleksibel dan responsif.
+          </p>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="col-md-3">
+        <div class="p-4 bg-secondary text-white h-100">
+          <h5 class="fw-bold">Sidebar</h5>
+          <p class="mb-0">
+            Bagian sidebar bisa diisi dengan menu tambahan, iklan, atau tautan penting.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+      <p class="mb-0">© 2025 Kelas Bootstrap Pemula. Dibuat untuk latihan pembelajaran.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
